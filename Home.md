@@ -149,7 +149,11 @@ The RitualBehaviorWorker_Speech worker class expects an IdeoLeader role, and a r
 
 As it says on the tin, allows any colonist, prisoner, or slave of the colony to be supplied for the role.
 
+# New RitualObligationTrigger classes
 
+## RitualObligationTrigger_Custom
+
+Not yet implemented, but planned for a future update.
 ## RitualRolePrisonerOrSlave_NonDuel
 
 The RitualRolePrisonerOrSlave class is used only for the duel ritual and as such only allows prisoners or slaves that are capable of fighting. The RitualRolePrisonerOrSlave_NonDuel does not check for fighting capability so that prisoners or slaves can be selected for new rituals where they don't have to fight.
