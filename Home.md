@@ -17,24 +17,24 @@ A list of ints that correspond to the ritual outcome's positivity index. This pa
 In a RitualAttachableOutcomeEffect, if this is set to false the attachable outcome can be applied on negative positivity indices. This is handy when combined with the triggerPositivityIndex for creating high risk/high reward rituals. 
 
 
-### string hediffToAdd;
+### List<string> hediffToAdd;
 
-The defName of a hediff to add to pawns in the appliesTo list (see below). When combined with your own custom hediffs, this allows rituals to produce many different kinds of effects and buffs. 
+The defNames of hediffs to add to pawns in the appliesTo list (see below). When combined with your own custom hediffs, this allows rituals to produce many different kinds of effects and buffs. 
 
 
 ### float hediffSeverity = 0f;
 
-If a hediffToAdd is specified, you may also optionally provide a severity for it to start at.
+If a hediffToAdd is specified, you may also optionally provide a severity for it to start at. This severity is applied to each hediff if you've included a list. (To specify hediffs at different severities, use additional nodes, see below).
 
 
 ### string bodyPart;
 
-If a hediffToAdd is specified, you may also optionally provide a body part for it to apply to.
+If a hediffToAdd is specified, you may also optionally provide a body part for it to apply to. The body part is used for each hediff if you've included a list. (To specify hediffs on different body parts, use additional nodes, see below).
 
 
-### string hediffToRemove;
+### List<string> hediffToRemove;
 
-The defName of a hediff to be entirely removed from pawns in the appliesTo list (see below). This removes all instances of the named hediff.
+The defNames of hediffs to be entirely removed from pawns in the appliesTo list (see below). This removes all instances of the named hediffs.
 
 
 ### string thought;
