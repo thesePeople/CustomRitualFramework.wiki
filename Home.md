@@ -54,15 +54,15 @@ If this is set to true, a random pawn from the appliesTo list is chosen instead 
 
 If this is set to true, it applies to all pawns _except_ the roles listed in the appliesTo list. This is often used to target all the spectators.
 
-### bool forEachPawn = false
+### bool forEachPawn = false;
 
 If this is set to true, the outcome is applied once for each pawn in the appliesTo list. When this is combined with nodes and randomFromNode (see below) this has the effect of choosing a different node in the list of nodes for each pawn. This means that each pawn can get a different hediff, thought, and/or inspiration. The "random buff per pawn" example attachable effect shows how this can be be set up.
  
-### string item
+### string item;
 
 The defName of a ThingDef corresponding to an item to drop from the sky for this outcome.
 
-### IntRange baseAmount
+### IntRange baseAmount;
 
 The number of items specified in 'item' that should be spawned. It can be 0.
 
