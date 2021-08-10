@@ -157,6 +157,6 @@ The RitualRolePrisonerOrSlave class is used only for the duel ritual and as such
 
 # New RitualObligationTrigger classes
 
-## RitualObligationTrigger_Custom
+## RitualObligationTrigger_Event
 
-Not yet implemented, but planned for a future update.
+Has properties of eventDefName and removeAfterTicks. When you specify an eventDefName the obligation triggers for that event. removeAfterTicks removes the obligation after that many ticks if the ritual doesn't take place. The obligation is also removed if the ritual is held.
