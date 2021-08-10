@@ -7,7 +7,7 @@
 - look into ObligationTriggers:
 	Death of a bonded pet, 
 	New colonist, 
-	Bad event (for example toxic cloud or something), 
+	Bad event (for example toxic cloud or something - may be possible with the RitualObligationTrigger_Event class), 
 	Periodic but less than yearly? (with obligation component to define how often?)	
 - new role selector classes
 - behaviorworker to REQUIRE stuff for the ritual	
@@ -20,3 +20,5 @@
 - appliesTo targeting scheme/option to target non-participants? Specify enemies too? Animals??
 - end mental break on targeted pawns? (they can't participate but would have to be included with above)
 - specify thoughts on missing obligation
+
+(a ? means 'maybe add this if it's feasible/not too much trouble/worth the effort while a lack of ? means "Yeah I'll get around to it")
