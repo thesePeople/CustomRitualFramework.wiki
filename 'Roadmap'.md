@@ -1,0 +1,22 @@
+- create weather event? (like call an eclipse)
+- trigger an arbitary event? 
+- refactor?
+- warning if attachment references roles that the ritual they're attaching it to doesn't have? 
+- add/remove traits from pawns?
+- list for abilities? 
+- look into ObligationTriggers:
+	Death of a bonded pet, 
+	New colonist, 
+	Bad event (for example toxic cloud or something), 
+	Periodic but less than yearly? (with obligation component to define how often?)	
+- new role selector classes
+- behaviorworker to REQUIRE stuff for the ritual	
+- new generic ritualstage jobgiver stuff?
+- other new generic behaviorworkers?	
+- ritual consume any Thing?
+- better fine-tuning for outcome chances?
+- create an initilization class that adds all incidents as potential attachable outcomes?
+- crop growth?
+- appliesTo targeting scheme/option to target non-participants? Specify enemies too? Animals??
+- end mental break on targeted pawns? (they can't participate but would have to be included with above)
+- specify thoughts on missing obligation
