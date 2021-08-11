@@ -10,7 +10,8 @@
 	Bad event (for example toxic cloud or something - may be possible with the RitualObligationTrigger_Event class), 
 	Periodic but less than yearly? (with obligation component to define how often?)	
 - new role selector classes
-- behaviorworker to REQUIRE stuff for the ritual	
+- behaviorworker to REQUIRE stuff for the ritual
+- cancellation trigger for a required thing not being usable/accessible	
 - new generic ritualstage jobgiver stuff?
 - other new generic behaviorworkers?	
 - ritual consume any Thing?
