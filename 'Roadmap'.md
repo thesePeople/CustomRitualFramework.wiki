@@ -21,5 +21,9 @@
 - appliesTo targeting scheme/option to target non-participants? Specify enemies too? Animals??
 - end mental break on targeted pawns? (they can't participate but would have to be included with above)
 - specify thoughts on missing obligation
+- rituals that require doing something before being unlocked
+- rituals that require quests before being unlocked
+- quests that require rituals to be performed as part of them?
+- outcomes on missing an obliged ritual? (flashstorms, manhunter packs, enemy raids)
 
 (a ? means 'maybe add this if it's feasible/not too much trouble/worth the effort while a lack of ? means "Yeah I'll get around to it")
