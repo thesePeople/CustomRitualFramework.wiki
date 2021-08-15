@@ -29,6 +29,7 @@
 - increase slave suppression
 - reduce prisoner resistance/will
 - reduce Ideoligion certainty
+- effects (probably mostly cosmetic) during a stage?
 - jobgiver for a pawn to consume an item during a ritual, for things like ritual psychite tea use
 - outcome to look into the current incident queue for prophecies? Add an incident to the queue so that the prophecy ritual technically changes the outcome?
 
