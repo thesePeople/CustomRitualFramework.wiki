@@ -27,5 +27,7 @@
 - outcomes on missing an obliged ritual? (flashstorms, manhunter packs, enemy raids)
 - specify outcomes when the ritual is a date ritual as opposed to any time? (As it stands, colonists get a penalty for missing a date ritual but no benefit above one that can be held any time. While date rituals are great for roleplay, modders may want to consider balance at times too and counterbalance a penalized missed obligation ritual with a better benefit)
 - increase slave suppression
+- reduce prisoner resistance/will
+- reduce Ideoligion certainty
 
 (a ? means 'maybe add this if it's feasible/not too much trouble/worth the effort while a lack of ? means "Yeah I'll get around to it")
