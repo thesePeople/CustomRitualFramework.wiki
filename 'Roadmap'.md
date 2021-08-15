@@ -30,5 +30,6 @@
 - reduce prisoner resistance/will
 - reduce Ideoligion certainty
 - jobgiver for a pawn to consume an item during a ritual, for things like ritual psychite tea use
+- outcome to look into the current incident queue for prophecies
 
 (a ? means 'maybe add this if it's feasible/not too much trouble/worth the effort while a lack of ? means "Yeah I'll get around to it")
