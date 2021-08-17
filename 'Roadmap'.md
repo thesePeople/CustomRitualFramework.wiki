@@ -26,7 +26,6 @@
 - quests that require rituals to be performed as part of them?
 - outcomes on missing an obliged ritual? (flashstorms, manhunter packs, enemy raids)
 - specify outcomes when the ritual is a date ritual as opposed to any time? (As it stands, colonists get a penalty for missing a date ritual but no benefit above one that can be held any time. While date rituals are great for roleplay, modders may want to consider balance at times too and counterbalance a penalized missed obligation ritual with a better benefit)
-- reduce prisoner resistance/will
 - reduce Ideoligion certainty
 - effects (probably mostly cosmetic) during a stage?
 - jobgiver for a pawn to consume an item during a ritual, for things like ritual psychite tea use
