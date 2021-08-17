@@ -1,5 +1,3 @@
-- create weather event? (like call an eclipse)
-- trigger an arbitary event? 
 - refactor?
 - warning if attachment references roles that the ritual they're attaching it to doesn't have? 
 - add/remove traits from pawns?
