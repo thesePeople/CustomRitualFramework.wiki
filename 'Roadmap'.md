@@ -12,7 +12,6 @@
 - cancellation trigger for a required thing not being usable/accessible	
 - new generic ritualstage jobgiver stuff?
 - other new generic behaviorworkers?	
-- ritual consume any Thing?
 - better fine-tuning for outcome chances?
 - create an initilization class that adds all incidents as potential attachable outcomes?
 - crop growth?
