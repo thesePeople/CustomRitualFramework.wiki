@@ -98,7 +98,7 @@ The defName of an incident to trigger on this outcome.
 
 ### ``IncidentParmsCustom incidentParms;``
 
-Supplies IncidentParms to the Incident specified in incident. Syntax is as follows: ``<incidentParms Class="TPRitualAttachableOutcomes.IncidentParmsCustom">``, followed by IncidentParmsCustom fields.
+Supplies IncidentParms to the Incident specified in incident. Syntax is as follows: ``<incidentParms Class="TPRitualAttachableOutcomes.IncidentParmsCustom">``, followed by [IncidentParmsCustom](https://github.com/thesePeople/CustomRitualFramework/wiki/IncidentParmsCustom) fields.
 
 ### ``float suppression = 0f;``
 
