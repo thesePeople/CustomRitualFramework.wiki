@@ -8,12 +8,11 @@
 	Bad event (for example toxic cloud or something - may be possible with the RitualObligationTrigger_Event class), 
 	Periodic but less than yearly? (with obligation component to define how often?)	
 - new role selector classes
-- behaviorworker to REQUIRE stuff for the ritual
 - cancellation trigger for a required thing not being usable/accessible	
 - new generic ritualstage jobgiver stuff?
 - other new generic behaviorworkers?	
 - better fine-tuning for outcome chances?
-- create an initilization class that adds all incidents as potential attachable outcomes?
+- create an initialization class that adds all incidents as potential attachable outcomes?
 - crop growth?
 - appliesTo targeting scheme/option to target non-participants? Specify enemies too? Animals??
 - end mental break on targeted pawns? (they can't participate but would have to be included with above)
