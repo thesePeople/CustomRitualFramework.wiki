@@ -1,5 +1,15 @@
 Welcome to the CustomRitualFramework wiki! Hopefully we'll have some documentation here soon
 
+# OutcomeEffectWorkers
+
+## RitualOutcomeEffectWorker_FromQuality_TP_Custom
+
+Allows the use of the RitualAttachableOutcomeEffectDef_TP_Custom modExtension to specify outcomes for this ritual.
+
+## TPRitualAttachableOutcomeEffectWorker_Custom
+
+Allows the use of the RitualAttachableOutcomeEffectDef_TP_Custom modExtension to specify attachable outcomes.
+
 # modExtensions
 
 ## [RitualAttachableOutcomeEffectDef_TP_Custom](https://github.com/thesePeople/CustomRitualFramework/wiki/RitualAttachableOutcomeEffectDef_TP_Custom)
@@ -13,6 +23,11 @@ This is a modExtension available on a *PreceptDef* with a preceptClass of Precep
 
 If this is supplied, it overrides the ritual's cooldown. Currently, the time display on the Gizmo is incorrect, but the tooltip shows the correct values. This is handy for creating rituals without attachable effects that have minor but more repeatable effects, such as the general thoughts pawns get from the ritual. It can also be used for rituals with more powerful outcomes and longer cooldowns.
 
+## TargetFilter_ModExtension
+
+### ``List<string> extraCandidates``
+
+defNames of extraCandidates for a ritual to start at. Used by some new RitualTargetFilter and RitualObligationTrigger classes. 
  
 # New RitualBehaviorWorker worker classes
 
@@ -38,3 +53,23 @@ The RitualRolePrisonerOrSlave class is used only for the duel ritual and as such
 ## RitualObligationTrigger_Event
 
 Has properties of eventDefName and removeAfterTicks. When you specify an eventDefName the obligation triggers for that event. removeAfterTicks removes the obligation after that many ticks if the ritual doesn't take place. The obligation is also removed if the ritual is held.
+
+# New RitualTargetFilters
+
+## RitualTargetFilter_Custom
+
+When used with the TargetFilter_ModExtesion, the extraCandidates field becomes the exact and total list of candidates that the ritual can be started at.
+
+## RitualTargetFilter_IdeoBuilding_Extra
+
+Allows extraCandidates on top of the IdeoBuildings as valid ritual start locations.
+
+# New RitualObligationTargetFilters
+
+## RitualObligationTargetWorker_AnyRitualSpotOrAltar_Extra
+
+When used with the TargetFilter_ModExtension, allows the extraCandidates field to supply additional potential targets
+
+## RitualObligationTargetWorker_Custom
+
+When used with the TargetFilter_ModExtension, the extraCandidates field becomes the exact and total list of candidates that the ritual can be started at.
