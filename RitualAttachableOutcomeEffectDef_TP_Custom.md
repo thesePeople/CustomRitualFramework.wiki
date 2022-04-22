@@ -135,11 +135,11 @@ Amount of Ideoligion certainty to offset for anyone who participates. Uses the f
 
 Currently only used when targeting caskets (grave, sarcophagus), when set to true allows for targeting of the innerPawn. (Also currently only used for resurrection rituals)
 
-### ''bool applyToInnerPawn = false;``
+### ``bool applyToInnerPawn = false;``
 
 When addInnerPawn is true, if applyToInnerPawn is also true this will apply any effects listed to the pawn. Currently only used for resurrection rituals as well, to give effects to a Pawn on resurrection. 
 
-### ''bool resurrect = false;``
+### ``bool resurrect = false;``
 
 When set to true, if addInnerPawn is also true, will resurrect a Pawn from a ritual started at a casket.
 
