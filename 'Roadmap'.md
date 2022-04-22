@@ -1,6 +1,5 @@
 - refactor?
 - warning if attachment references roles that the ritual they're attaching it to doesn't have? 
-- add/remove traits from pawns?
 - list for abilities? 
 - look into ObligationTriggers:
 	Death of a bonded pet, 
