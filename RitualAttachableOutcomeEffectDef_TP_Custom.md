@@ -47,6 +47,21 @@ The defName of an inspiration to add to pawns in the appliesTo list (see below).
  
 The defName of an ability to add to pawns in the appliesTo list (see below).
 
+### ``string trait;``
+ 
+The defName of a trait to add (or remove if the following flag is set) to pawns in the appliesTo list (see below).
+
+### ``bool removeTrait = false;``
+ 
+If set to true, will remove the trait specified in trait from pawns in the appliesTo list (see below).
+
+### ``float traitDegree = 0f;``
+
+If trait is defined and removeTrait is false or unspecified, this is the degree of the trait to be added. Used only for spectrum traits.
+
+### ``bool traitForced = false;``
+
+When the trait is added to the pawn, you can choose whether to set the forced flag on it. Defaults to false if this is unspecified.
 
 ### ``List<string> appliesTo;``
 
