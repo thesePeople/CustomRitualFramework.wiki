@@ -65,7 +65,7 @@ When the trait is added to the pawn, you can choose whether to set the forced fl
 
 ### ``List<string> appliesTo;``
 
-A list of roleIds to apply the outcome to. It's important to note that the roleIds are the ritual roles, which may or may not have anything to do with the IdeoRoles. If this is not supplied, it defaults to applying to all the pawns who were involved in the ritual. The appleisTo list is used with hediffs to add, hediffs to remove, thoughts, inspirations, and abilities.
+A list of roleIds to apply the outcome to. It's important to note that the roleIds are the ritual roles, which may or may not have anything to do with the IdeoRoles. If this is not supplied, it defaults to applying to all the pawns who were involved in the ritual. The appleisTo list is used with hediffs to add, hediffs to remove, thoughts, inspirations, abilities, and traits.
 
 
 ### ``bool appliesToRandom = false;``
