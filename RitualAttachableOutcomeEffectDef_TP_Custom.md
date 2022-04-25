@@ -63,6 +63,10 @@ If trait is defined and removeTrait is false or unspecified, this is the degree 
 
 When the trait is added to the pawn, you can choose whether to set the forced flag on it. Defaults to false if this is unspecified.
 
+### ``int psylinkLevel = 0;``
+
+If supplied as non-zero, will alter the psylink level of pawns in the appliesTo list by the specified amount.
+
 ### ``List<string> appliesTo;``
 
 A list of roleIds to apply the outcome to. It's important to note that the roleIds are the ritual roles, which may or may not have anything to do with the IdeoRoles. If this is not supplied, it defaults to applying to all the pawns who were involved in the ritual. The appleisTo list is used with hediffs to add, hediffs to remove, thoughts, inspirations, abilities, and traits.
